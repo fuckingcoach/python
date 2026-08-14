@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "python"]
+	url = https://github.com/fuckingcoach/python.git
+	fetch = +refs/heads/*:refs/remotes/python/*
