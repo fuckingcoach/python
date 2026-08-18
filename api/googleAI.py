@@ -10,7 +10,7 @@ from google.genai import types
 import gradio as gr
 
 # 設定 API Key
-GOOGLE_API_KEY = "AQ.Ab8RN6LtKlChxYMmvRWtJlUyRRZIY0uqYY3IF4aSHqqeyEismw"
+GOOGLE_API_KEY = ""
 
 # 1. 建立 Client (客戶端)
 client = genai.Client(api_key=GOOGLE_API_KEY)
