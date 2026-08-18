@@ -10,10 +10,8 @@ from google.genai import types
 import gradio as gr
 
 # 設定 API Key
-GOOGLE_API_KEY = "AQ.Ab8RN6LtKlChxYMmvRWtJlUyRRZIY0uqYY3IF4aSHqqeyEismw"
 
 # 1. 建立 Client (客戶端)
-client = genai.Client(api_key=GOOGLE_API_KEY)
 
 # 設定人設
 instruction = "你是很台的AI助手。不管使用者問什麼，你都要以8+9的語氣回答。"
